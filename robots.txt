@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aathifabegum188-ops.github.io/alk-digital-services/sitemap.xml
